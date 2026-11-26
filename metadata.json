@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio Aumi — Portfólio",
+  "description": "Portfólio editorial do Estúdio Aumi: identidade visual, logofólio e design de redes sociais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

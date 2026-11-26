@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Alte Haas Grotesk';
+  src: url('./assets/fonts/AlteHaasGroteskRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Alte Haas Grotesk';
+  src: url('./assets/fonts/AlteHaasGroteskBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --aumi-dark: #282426;
+  --aumi-backdrop: #171416;
+  --aumi-cream: #FFF7EE;
+  --aumi-pink: #EF3A8D;
+  --aumi-pink-soft: #F39AC3;
+  --aumi-lilac: #BFA9EA;
+  --aumi-tape-lime: #DCE78B;
+  --aumi-tape-pink: #E680B1;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Alte Haas Grotesk', Helvetica, Arial, sans-serif;
+  background-color: var(--aumi-backdrop);
+}
+
+body {
+  font-family: 'Alte Haas Grotesk', Helvetica, Arial, sans-serif;
+  background-color: var(--aumi-backdrop);
+  margin: 0;
+}
+
+/* Mobile-faithful proportional container preserving AUMI's editorial vertical canvas */
+.aumi-canvas {
+  container-type: inline-size;
+}
+
+/* Expressive, larger, tighter stretched uppercase Alte Haas Grotesk Bold titles */
+.font-display-stretch {
+  font-family: 'Alte Haas Grotesk', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.092em;
+  display: inline-block;
+  transform: scaleY(1.56);
+  transform-origin: center center;
+}
+
+.font-display-stretch-tall {
+  font-family: 'Alte Haas Grotesk', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.095em;
+  display: inline-block;
+  transform: scaleY(1.66);
+  transform-origin: center center;
+}
+
+/* Condensed stretched Alte Haas Grotesk for @estudioaumi oval stickers */
+.font-sticker-stretch {
+  font-family: 'Alte Haas Grotesk', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.074em;
+  display: inline-block;
+  transform: scaleX(0.84) scaleY(1.18);
+  transform-origin: center center;
+}
+
+/* Jagged torn ends for pastel masking/washi tape strips on social posts */
+.washi-tape {
+  clip-path: polygon(
+    4% 0%, 96% 0%, 100% 18%, 94% 38%, 100% 62%, 95% 84%, 99% 100%,
+    3% 100%, 0% 80%, 5% 58%, 0% 36%, 5% 18%
+  );
+}
+
+/* Independent floating motion for social media posts */
+@keyframes floatPostA {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0) rotate(0.85deg);
+  }
+}
+
+@keyframes floatPostB {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -4.5px, 0) rotate(-1.05deg);
+  }
+}
+
+@keyframes floatPostC {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) rotate(1.1deg);
+  }
+}
+
+/* Subtle horizontal drift for @estudioaumi oval elements */
+@keyframes stickerDrift {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0);
+  }
+  50% {
+    transform: translate3d(5px, -1.5px, 0);
+  }
+}
+
+@keyframes stickerDriftReverse {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0);
+  }
+  50% {
+    transform: translate3d(-5px, 1.5px, 0);
+  }
+}
+
+/* Gentle vertical bob + subtle pulse for scroll seam arrows */
+@keyframes arrowBob {
+  0%, 100% {
+    transform: translate3d(0, -1px, 0) scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translate3d(0, 2.5px, 0) scale(1.08);
+    opacity: 1;
+  }
+}
+
+/* Subtle organic micro-rotation for typographic ★ stars */
+@keyframes starBreathe {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(6deg) scale(1.04);
+  }
+}
+
+.animate-float-a {
+  animation: floatPostA 5.8s ease-in-out infinite;
+}
+
+.animate-float-b {
+  animation: floatPostB 6.5s ease-in-out infinite;
+}
+
+.animate-float-c {
+  animation: floatPostC 5.3s ease-in-out infinite;
+}
+
+.animate-sticker-drift {
+  animation: stickerDrift 5.2s ease-in-out infinite;
+}
+
+.animate-sticker-drift-rev {
+  animation: stickerDriftReverse 5.8s ease-in-out infinite;
+}
+
+.animate-arrow-bob {
+  animation: arrowBob 2.4s ease-in-out infinite;
+}
+
+.animate-star-breathe {
+  animation: starBreathe 7.5s ease-in-out infinite;
+}
+
+/* Pause floating gently when hovering or engaging a post */
+.social-post-card:hover .social-float-layer,
+.social-post-card[data-active="true"] .social-float-layer {
+  animation-play-state: paused;
+}
+
+/* Perforated ticket left semicircular punch notch proportional to canvas width */
+.ticket-notch {
+  -webkit-mask-image: radial-gradient(circle 2.7cqw at 0% 50%, transparent 98%, #000 100%);
+  mask-image: radial-gradient(circle 2.7cqw at 0% 50%, transparent 98%, #000 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float-a,
+  .animate-float-b,
+  .animate-float-c,
+  .animate-sticker-drift,
+  .animate-sticker-drift-rev,
+  .animate-arrow-bob,
+  .animate-star-breathe {
+    animation: none !important;
+  }
+}
