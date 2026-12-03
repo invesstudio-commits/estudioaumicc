@@ -6,12 +6,12 @@ import logoLivia from '../assets/logos/logo-livia.png';
 import logoBemMeCheira from '../assets/logos/logo-bemmecheira.png';
 import logoCasoAberto from '../assets/logos/logo-casoaberto.png';
 
-import postGirlsOnly from '../assets/posts/post-1-girls-only.jpg';
-import postVoceNaoPrecisa from '../assets/posts/post-2-voce-nao-precisa.jpg';
-import postCrescerFa from '../assets/posts/post-3-crescer-fa.jpg';
-import postComoPosso from '../assets/posts/post-4-como-posso.jpg';
+import postFraqTopo from '../assets/posts/post-1-fraq-topo.jpg';
+import postStaticBasico from '../assets/posts/post-2-static-basico.jpg';
+import postHappyHour from '../assets/posts/post-3-happy-hour.jpg';
+import postFraqTashaTracie from '../assets/posts/post-4-fraq-tasha-tracie.jpg';
 import postProcesso from '../assets/posts/post-5-processo.jpg';
-import postRecortesJunho from '../assets/posts/post-6-recortes-junho.jpg';
+import postStaticCamiseta from '../assets/posts/post-6-static-camiseta.jpg';
 
 export const AUMI_WORDMARK_IMG = aumiScriptImg;
 
@@ -115,12 +115,12 @@ export const LOGO_PROJECTS: LogoProject[] = [
 
 export const SOCIAL_POSTS: SocialPostProject[] = [
   {
-    id: 'inves-girls-only',
+    id: 'fraq-girls-topo',
     indexLabel: '01',
-    name: 'INVES STUDIO',
-    subtitle: 'Girls Only',
-    image: postGirlsOnly,
-    alt: 'Arte para redes sociais: Por que nosso studio é Girls Only?',
+    name: 'FRAQ GIRLS',
+    subtitle: 'O Topo Também É Nosso',
+    image: postFraqTopo,
+    alt: 'Arte para redes sociais @fraqgirls.rap: O Topo Também É Nosso — Por que mulheres ainda precisam lutar por espaço no rap?',
     baseRotate: 9.5,
     hoverRotate: 3,
     tapeColor: '#DCE78B',
@@ -129,12 +129,12 @@ export const SOCIAL_POSTS: SocialPostProject[] = [
     floatDelay: '0s',
   },
   {
-    id: 'ayla-voce-nao-precisa',
+    id: 'static-club-basico',
     indexLabel: '02',
-    name: 'AYLA DESIGN CO.',
-    subtitle: 'Você Não Precisa',
-    image: postVoceNaoPrecisa,
-    alt: 'Arte para redes sociais: Você não precisa entender meus gostos, só precisa respeitar!',
+    name: 'STATIC CLUB',
+    subtitle: 'O Básico Nunca Sai de Moda',
+    image: postStaticBasico,
+    alt: 'Arte para redes sociais STATICCLUB.WEAR: O básico nunca sai de moda',
     baseRotate: -10.5,
     hoverRotate: -3.5,
     tapeColor: '#E680B1',
@@ -143,12 +143,12 @@ export const SOCIAL_POSTS: SocialPostProject[] = [
     floatDelay: '-1.8s',
   },
   {
-    id: 'aster-club-crescer',
+    id: 'cafeteria-happy-hour',
     indexLabel: '03',
-    name: 'ASTER CLUB',
-    subtitle: 'Acessórios Fanmade',
-    image: postCrescerFa,
-    alt: 'Arte para redes sociais Aster Club: Crescer não significa deixar de ser fã',
+    name: 'CAFETERIA',
+    subtitle: 'Happy Hour 20% Off',
+    image: postHappyHour,
+    alt: 'Arte para redes sociais de cafeteria: Happy Hour 20% off de terça a domingo, das 8:00AM às 10:00AM',
     baseRotate: -15.5,
     hoverRotate: -5.5,
     tapeColor: '#E680B1',
@@ -157,12 +157,12 @@ export const SOCIAL_POSTS: SocialPostProject[] = [
     floatDelay: '-3.1s',
   },
   {
-    id: 'inves-servicos',
+    id: 'fraq-girls-tasha-tracie',
     indexLabel: '04',
-    name: 'INVES STUDIO',
-    subtitle: 'Como Posso Ajudar',
-    image: postComoPosso,
-    alt: 'Arte para redes sociais: Como eu posso ajudar sua marca',
+    name: 'FRAQ GIRLS',
+    subtitle: 'Tasha & Tracie',
+    image: postFraqTashaTracie,
+    alt: 'Arte para redes sociais @fraqgirls.rap: Tasha & Tracie: muito além da música.',
     baseRotate: 10.5,
     hoverRotate: 3.5,
     tapeColor: '#E680B1',
@@ -185,12 +185,12 @@ export const SOCIAL_POSTS: SocialPostProject[] = [
     floatDelay: '-2.4s',
   },
   {
-    id: 'ayla-recortes-junho',
+    id: 'static-club-camiseta',
     indexLabel: '06',
-    name: 'AYLA DESIGN CO.',
-    subtitle: 'Recortes de Junho',
-    image: postRecortesJunho,
-    alt: 'Arte para redes sociais Ayla Design Co.: Recortes de Junho',
+    name: 'STATIC CLUB',
+    subtitle: 'Como Uma Camiseta',
+    image: postStaticCamiseta,
+    alt: 'Arte para redes sociais STATICCLUB.WEAR: Como uma camiseta pode transformar todo o seu look?',
     baseRotate: 5.8,
     hoverRotate: 1.5,
     tapeColor: '#E680B1',

@@ -17,7 +17,7 @@ const COLLAGE_LAYOUT: Record<
     zClass: string;
   }
 > = {
-  'inves-girls-only': {
+  'fraq-girls-topo': {
     left: '2%',
     top: '10.5%',
     width: '30%',
@@ -25,7 +25,7 @@ const COLLAGE_LAYOUT: Record<
     hoverRotate: 3.5,
     zClass: 'z-10',
   },
-  'ayla-voce-nao-precisa': {
+  'static-club-basico': {
     left: '35.5%',
     top: '8%',
     width: '29.5%',
@@ -33,7 +33,7 @@ const COLLAGE_LAYOUT: Record<
     hoverRotate: -4,
     zClass: 'z-10',
   },
-  'aster-club-crescer': {
+  'cafeteria-happy-hour': {
     left: '68.5%',
     top: '0.5%',
     width: '28.5%',
@@ -41,7 +41,7 @@ const COLLAGE_LAYOUT: Record<
     hoverRotate: -6,
     zClass: 'z-20',
   },
-  'inves-servicos': {
+  'fraq-girls-tasha-tracie': {
     left: '6.5%',
     top: '48.5%',
     width: '29.5%',
@@ -57,7 +57,7 @@ const COLLAGE_LAYOUT: Record<
     hoverRotate: -1,
     zClass: 'z-30',
   },
-  'ayla-recortes-junho': {
+  'static-club-camiseta': {
     left: '69.5%',
     top: '46.5%',
     width: '28.5%',
